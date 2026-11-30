@@ -5,6 +5,7 @@ using namespace std;
 
 int main ()
 {
+    // intialising code
     cout<<"Enter number of test cases\n";
     int t;
     cin>>t;
